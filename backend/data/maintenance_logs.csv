@@ -1,0 +1,91 @@
+log_id,vehicle_id,service_date,service_type,issue_category,technician,downtime_hours,parts_cost,labor_cost,total_cost,odometer,outcome,next_service_due,repeat_issue,recommended_action
+LOG-001,VH-019,2026-03-26 00:00:00,Tire Service,Tires,Mobile Tech,36,1984,3780,5764,178583,Completed,2026-06-19 00:00:00,No,Review parts stocking
+LOG-002,VH-022,2026-03-10 00:00:00,EV Battery Check,Telematics,Dealer,16,1422,2160,3582,136645,Completed,2026-05-23 00:00:00,Yes,Root cause analysis
+LOG-003,VH-018,2026-01-19 00:00:00,Tire Service,Telematics,Vendor,3,2104,357,2461,61257,Monitor,2026-05-06 00:00:00,No,Normal PM cycle
+LOG-004,VH-005,2026-03-01 00:00:00,Repair,Cooling,Mobile Tech,12,706,1356,2062,104271,Completed,2026-07-17 00:00:00,Yes,Root cause analysis
+LOG-005,VH-021,2026-01-03 00:00:00,Brake Service,Pump/PTO,Dealer,12,54,1584,1638,73225,Completed,2026-03-23 00:00:00,No,Normal PM cycle
+LOG-006,VH-017,2026-02-28 00:00:00,Preventive Maintenance,Oil/Fluids,Bay 1,2,1121,232,1353,87524,Parts Ordered,2026-07-21 00:00:00,Yes,Root cause analysis
+LOG-007,VH-019,2026-03-03 00:00:00,Brake Service,Cooling,Vendor,8,911,944,1855,178831,Parts Ordered,2026-05-30 00:00:00,No,Normal PM cycle
+LOG-008,VH-005,2026-04-10 00:00:00,Tire Service,Brakes,Bay 1,12,3930,1140,5070,105833,Completed,2026-07-10 00:00:00,No,Normal PM cycle
+LOG-009,VH-021,2026-04-25 00:00:00,Brake Service,Battery,Vendor,8,3332,1088,4420,69449,Completed,2026-07-01 00:00:00,No,Normal PM cycle
+LOG-010,VH-030,2026-01-20 00:00:00,Brake Service,Oil/Fluids,Dealer,24,2075,2280,4355,114691,Completed,2026-03-26 00:00:00,Yes,Root cause analysis
+LOG-011,VH-006,2026-04-02 00:00:00,DOT Inspection,Pump/PTO,Bay 2,4,518,572,1090,151535,Completed,2026-06-02 00:00:00,No,Normal PM cycle
+LOG-012,VH-017,2025-12-28 00:00:00,Preventive Maintenance,Cooling,Bay 1,36,3441,4932,8373,81201,Completed,2026-05-02 00:00:00,No,Review parts stocking
+LOG-013,VH-029,2026-01-30 00:00:00,EV Battery Check,Battery,Bay 2,36,92,3924,4016,51757,Monitor,2026-05-29 00:00:00,Yes,Root cause analysis
+LOG-014,VH-008,2026-05-06 00:00:00,EV Battery Check,Oil/Fluids,Mobile Tech,8,1942,1008,2950,146783,Completed,2026-08-16 00:00:00,No,Normal PM cycle
+LOG-015,VH-021,2026-01-11 00:00:00,DOT Inspection,Cooling,Bay 2,16,2213,1648,3861,63260,Completed,2026-03-22 00:00:00,Yes,Root cause analysis
+LOG-016,VH-027,2026-04-11 00:00:00,Tire Service,Battery,Dealer,4,2717,388,3105,178648,Monitor,2026-07-22 00:00:00,No,Normal PM cycle
+LOG-017,VH-027,2026-01-17 00:00:00,Hydraulic Service,Electrical,Dealer,2,257,224,481,181196,Completed,2026-05-30 00:00:00,No,Normal PM cycle
+LOG-018,VH-020,2026-01-03 00:00:00,Brake Service,Tires,Mobile Tech,3,1445,282,1727,173664,Completed,2026-03-18 00:00:00,Yes,Root cause analysis
+LOG-019,VH-005,2025-12-04 00:00:00,EV Battery Check,Brakes,Bay 1,2,292,174,466,105773,Escalated,2026-04-25 00:00:00,Yes,Root cause analysis
+LOG-020,VH-003,2026-01-01 00:00:00,Hydraulic Service,Pump/PTO,Bay 1,12,1672,1644,3316,146310,Parts Ordered,2026-05-26 00:00:00,Yes,Root cause analysis
+LOG-021,VH-008,2026-04-10 00:00:00,Tire Service,Brakes,Bay 2,6,957,522,1479,146854,Escalated,2026-06-20 00:00:00,No,Normal PM cycle
+LOG-022,VH-004,2025-12-18 00:00:00,Repair,Cooling,Mobile Tech,6,2452,630,3082,142619,Monitor,2026-03-21 00:00:00,Yes,Root cause analysis
+LOG-023,VH-002,2026-02-27 00:00:00,Hydraulic Service,Pump/PTO,Bay 1,12,4166,1380,5546,115337,Completed,2026-07-16 00:00:00,Yes,Root cause analysis
+LOG-024,VH-014,2026-01-20 00:00:00,EV Battery Check,Brakes,Vendor,3,2880,345,3225,28969,Completed,2026-05-28 00:00:00,No,Normal PM cycle
+LOG-025,VH-027,2026-03-20 00:00:00,Preventive Maintenance,Telematics,Dealer,4,3612,340,3952,184491,Completed,2026-06-24 00:00:00,Yes,Root cause analysis
+LOG-026,VH-004,2026-01-27 00:00:00,Repair,Electrical,Bay 2,4,4091,488,4579,142444,Parts Ordered,2026-04-30 00:00:00,No,Normal PM cycle
+LOG-027,VH-016,2026-04-20 00:00:00,EV Battery Check,Telematics,Mobile Tech,3,702,348,1050,171930,Escalated,2026-08-29 00:00:00,Yes,Root cause analysis
+LOG-028,VH-004,2026-02-19 00:00:00,DOT Inspection,Cooling,Mobile Tech,16,745,1792,2537,133576,Escalated,2026-04-23 00:00:00,No,Normal PM cycle
+LOG-029,VH-014,2026-01-13 00:00:00,DOT Inspection,Oil/Fluids,Mobile Tech,36,1441,3924,5365,26031,Escalated,2026-04-12 00:00:00,No,Review parts stocking
+LOG-030,VH-019,2026-03-10 00:00:00,DOT Inspection,Battery,Dealer,36,1312,5040,6352,170869,Monitor,2026-08-01 00:00:00,No,Review parts stocking
+LOG-031,VH-023,2026-03-28 00:00:00,Brake Service,Electrical,Mobile Tech,6,1072,636,1708,26619,Escalated,2026-08-24 00:00:00,No,Normal PM cycle
+LOG-032,VH-010,2025-12-03 00:00:00,DOT Inspection,Electrical,Mobile Tech,4,1317,400,1717,133282,Completed,2026-04-19 00:00:00,No,Normal PM cycle
+LOG-033,VH-007,2026-03-27 00:00:00,DOT Inspection,Cooling,Mobile Tech,3,1388,381,1769,208004,Completed,2026-07-14 00:00:00,No,Normal PM cycle
+LOG-034,VH-014,2026-03-23 00:00:00,Tire Service,Battery,Bay 1,6,935,750,1685,25582,Completed,2026-06-26 00:00:00,No,Normal PM cycle
+LOG-035,VH-001,2026-02-19 00:00:00,DOT Inspection,Cooling,Vendor,16,1862,1872,3734,26628,Completed,2026-06-18 00:00:00,Yes,Root cause analysis
+LOG-036,VH-024,2026-02-18 00:00:00,Hydraulic Service,Electrical,Vendor,2,2024,286,2310,151280,Monitor,2026-07-17 00:00:00,No,Normal PM cycle
+LOG-037,VH-028,2026-04-04 00:00:00,Tire Service,Electrical,Dealer,4,1057,456,1513,156154,Completed,2026-07-06 00:00:00,Yes,Root cause analysis
+LOG-038,VH-023,2025-12-22 00:00:00,Brake Service,Pump/PTO,Vendor,4,2088,556,2644,27249,Monitor,2026-04-19 00:00:00,Yes,Root cause analysis
+LOG-039,VH-022,2025-12-14 00:00:00,Preventive Maintenance,Cooling,Vendor,4,2727,536,3263,149330,Monitor,2026-04-15 00:00:00,Yes,Root cause analysis
+LOG-040,VH-007,2026-04-21 00:00:00,EV Battery Check,Battery,Vendor,6,2892,546,3438,195790,Parts Ordered,2026-08-17 00:00:00,No,Normal PM cycle
+LOG-041,VH-001,2025-12-20 00:00:00,Tire Service,Brakes,Vendor,12,2848,1332,4180,24830,Monitor,2026-03-16 00:00:00,No,Normal PM cycle
+LOG-042,VH-012,2025-12-20 00:00:00,Preventive Maintenance,Pump/PTO,Dealer,2,2108,204,2312,29398,Monitor,2026-02-25 00:00:00,Yes,Root cause analysis
+LOG-043,VH-021,2025-12-05 00:00:00,Hydraulic Service,Pump/PTO,Dealer,12,2212,1092,3304,70101,Completed,2026-03-26 00:00:00,No,Normal PM cycle
+LOG-044,VH-007,2026-04-20 00:00:00,EV Battery Check,Electrical,Bay 2,4,604,544,1148,196589,Escalated,2026-07-13 00:00:00,No,Normal PM cycle
+LOG-045,VH-012,2025-12-13 00:00:00,Hydraulic Service,Battery,Mobile Tech,16,3874,1648,5522,23204,Parts Ordered,2026-05-05 00:00:00,No,Normal PM cycle
+LOG-046,VH-026,2026-04-04 00:00:00,Tire Service,Oil/Fluids,Mobile Tech,8,3121,1024,4145,126132,Monitor,2026-08-28 00:00:00,No,Normal PM cycle
+LOG-047,VH-012,2026-03-31 00:00:00,EV Battery Check,Telematics,Bay 2,8,2664,920,3584,27710,Monitor,2026-08-17 00:00:00,Yes,Root cause analysis
+LOG-048,VH-030,2026-03-16 00:00:00,Brake Service,Telematics,Vendor,16,507,1440,1947,115930,Parts Ordered,2026-06-25 00:00:00,No,Normal PM cycle
+LOG-049,VH-001,2025-12-15 00:00:00,Brake Service,Brakes,Vendor,2,1758,290,2048,35809,Escalated,2026-03-22 00:00:00,No,Normal PM cycle
+LOG-050,VH-005,2026-04-03 00:00:00,Hydraulic Service,Tires,Vendor,4,3742,428,4170,95181,Completed,2026-06-28 00:00:00,No,Normal PM cycle
+LOG-051,VH-029,2025-12-07 00:00:00,EV Battery Check,Battery,Bay 1,3,2473,291,2764,57491,Escalated,2026-03-04 00:00:00,Yes,Root cause analysis
+LOG-052,VH-018,2026-05-02 00:00:00,Brake Service,Oil/Fluids,Dealer,8,3472,792,4264,58025,Completed,2026-08-30 00:00:00,No,Normal PM cycle
+LOG-053,VH-015,2026-04-26 00:00:00,DOT Inspection,Telematics,Dealer,24,2059,2784,4843,93445,Parts Ordered,2026-09-09 00:00:00,Yes,Root cause analysis
+LOG-054,VH-023,2026-01-08 00:00:00,EV Battery Check,Brakes,Bay 2,24,2471,3312,5783,26557,Completed,2026-05-02 00:00:00,No,Normal PM cycle
+LOG-055,VH-021,2026-03-01 00:00:00,Brake Service,Battery,Dealer,2,208,248,456,73027,Escalated,2026-06-11 00:00:00,Yes,Root cause analysis
+LOG-056,VH-025,2026-04-26 00:00:00,Preventive Maintenance,Telematics,Mobile Tech,2,1787,260,2047,194486,Escalated,2026-07-11 00:00:00,No,Normal PM cycle
+LOG-057,VH-016,2026-01-18 00:00:00,Brake Service,Oil/Fluids,Mobile Tech,36,1766,3708,5474,177709,Completed,2026-05-12 00:00:00,No,Review parts stocking
+LOG-058,VH-010,2026-03-03 00:00:00,DOT Inspection,Battery,Bay 1,24,3347,2544,5891,136877,Completed,2026-07-05 00:00:00,No,Normal PM cycle
+LOG-059,VH-011,2026-04-13 00:00:00,Tire Service,Pump/PTO,Vendor,12,2491,1116,3607,128098,Escalated,2026-06-23 00:00:00,Yes,Root cause analysis
+LOG-060,VH-019,2026-05-20 00:00:00,Brake Service,Oil/Fluids,Vendor,16,2500,1456,3956,184581,Completed,2026-08-12 00:00:00,No,Normal PM cycle
+LOG-061,VH-030,2026-01-13 00:00:00,DOT Inspection,Oil/Fluids,Dealer,16,1244,2000,3244,118457,Escalated,2026-06-10 00:00:00,Yes,Root cause analysis
+LOG-062,VH-021,2026-04-18 00:00:00,Repair,Tires,Mobile Tech,3,1525,420,1945,73173,Monitor,2026-06-29 00:00:00,Yes,Root cause analysis
+LOG-063,VH-018,2026-03-27 00:00:00,Brake Service,Oil/Fluids,Dealer,8,1553,888,2441,71014,Completed,2026-05-28 00:00:00,No,Normal PM cycle
+LOG-064,VH-019,2026-01-19 00:00:00,Tire Service,Brakes,Bay 1,2,1013,268,1281,171406,Monitor,2026-06-01 00:00:00,No,Normal PM cycle
+LOG-065,VH-022,2026-02-22 00:00:00,EV Battery Check,Battery,Bay 2,4,3934,536,4470,142747,Parts Ordered,2026-05-06 00:00:00,Yes,Root cause analysis
+LOG-066,VH-029,2026-04-24 00:00:00,Hydraulic Service,Brakes,Bay 2,2,3537,170,3707,65440,Escalated,2026-09-16 00:00:00,Yes,Root cause analysis
+LOG-067,VH-028,2026-05-01 00:00:00,Tire Service,Tires,Bay 1,4,3909,344,4253,158728,Escalated,2026-09-10 00:00:00,No,Normal PM cycle
+LOG-068,VH-012,2025-12-06 00:00:00,Tire Service,Cooling,Bay 1,4,730,412,1142,25355,Parts Ordered,2026-05-05 00:00:00,No,Normal PM cycle
+LOG-069,VH-023,2026-05-24 00:00:00,Tire Service,Cooling,Mobile Tech,2,536,170,706,19716,Escalated,2026-10-18 00:00:00,Yes,Root cause analysis
+LOG-070,VH-024,2025-12-30 00:00:00,Tire Service,Tires,Bay 2,4,4024,492,4516,164274,Completed,2026-04-16 00:00:00,No,Normal PM cycle
+LOG-071,VH-026,2026-05-03 00:00:00,Hydraulic Service,Battery,Mobile Tech,12,1383,1500,2883,117149,Monitor,2026-09-01 00:00:00,No,Normal PM cycle
+LOG-072,VH-026,2026-01-07 00:00:00,Hydraulic Service,Oil/Fluids,Bay 2,12,2435,1224,3659,129293,Parts Ordered,2026-05-30 00:00:00,No,Normal PM cycle
+LOG-073,VH-020,2026-03-14 00:00:00,Hydraulic Service,Battery,Mobile Tech,16,2056,1744,3800,167857,Escalated,2026-06-30 00:00:00,No,Normal PM cycle
+LOG-074,VH-023,2026-06-01 00:00:00,Repair,Tires,Vendor,12,2194,1224,3418,27266,Completed,2026-10-14 00:00:00,Yes,Root cause analysis
+LOG-075,VH-005,2026-03-23 00:00:00,Hydraulic Service,Pump/PTO,Bay 2,36,4135,3852,7987,99282,Completed,2026-07-30 00:00:00,No,Review parts stocking
+LOG-076,VH-026,2026-04-03 00:00:00,Repair,Oil/Fluids,Dealer,8,511,1024,1535,123807,Monitor,2026-08-31 00:00:00,No,Normal PM cycle
+LOG-077,VH-015,2026-01-14 00:00:00,Hydraulic Service,Telematics,Dealer,3,2949,402,3351,95116,Completed,2026-05-04 00:00:00,No,Normal PM cycle
+LOG-078,VH-017,2026-01-02 00:00:00,Repair,Telematics,Dealer,6,1589,588,2177,88097,Completed,2026-03-26 00:00:00,No,Normal PM cycle
+LOG-079,VH-025,2026-01-20 00:00:00,EV Battery Check,Battery,Bay 1,4,2057,348,2405,193214,Completed,2026-04-03 00:00:00,No,Normal PM cycle
+LOG-080,VH-005,2026-03-13 00:00:00,Preventive Maintenance,Electrical,Vendor,2,2865,204,3069,99530,Parts Ordered,2026-05-14 00:00:00,Yes,Root cause analysis
+LOG-081,VH-016,2026-01-02 00:00:00,Tire Service,Tires,Mobile Tech,6,2183,864,3047,172073,Completed,2026-04-26 00:00:00,Yes,Root cause analysis
+LOG-082,VH-027,2026-05-23 00:00:00,Preventive Maintenance,Telematics,Dealer,12,1686,1152,2838,186872,Completed,2026-07-25 00:00:00,Yes,Root cause analysis
+LOG-083,VH-016,2026-05-16 00:00:00,EV Battery Check,Brakes,Vendor,16,1022,2080,3102,183366,Completed,2026-08-24 00:00:00,No,Normal PM cycle
+LOG-084,VH-013,2026-04-16 00:00:00,Preventive Maintenance,Cooling,Mobile Tech,24,1348,2592,3940,68661,Escalated,2026-07-13 00:00:00,No,Normal PM cycle
+LOG-085,VH-002,2026-01-11 00:00:00,Preventive Maintenance,Brakes,Bay 2,2,425,202,627,116402,Parts Ordered,2026-06-10 00:00:00,No,Normal PM cycle
+LOG-086,VH-011,2026-05-31 00:00:00,Tire Service,Telematics,Mobile Tech,6,2487,732,3219,128016,Monitor,2026-10-21 00:00:00,Yes,Root cause analysis
+LOG-087,VH-009,2026-02-22 00:00:00,Hydraulic Service,Tires,Bay 1,3,3111,345,3456,47674,Completed,2026-06-18 00:00:00,No,Normal PM cycle
+LOG-088,VH-015,2026-04-13 00:00:00,EV Battery Check,Tires,Dealer,2,1325,288,1613,82497,Completed,2026-06-21 00:00:00,No,Normal PM cycle
+LOG-089,VH-004,2026-02-23 00:00:00,Preventive Maintenance,Telematics,Bay 2,2,655,226,881,142566,Completed,2026-05-23 00:00:00,No,Normal PM cycle
+LOG-090,VH-011,2026-04-06 00:00:00,Hydraulic Service,Tires,Mobile Tech,2,1516,260,1776,130311,Parts Ordered,2026-06-23 00:00:00,No,Normal PM cycle

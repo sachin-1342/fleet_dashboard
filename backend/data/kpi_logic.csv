@@ -1,0 +1,9 @@
+kpi,formula,green,yellow,red,cadence,owner,action
+Fleet Availability,Available vehicles / total fleet,>= 90%,85% - 89%,< 85%,Daily,Fleet Manager,"Reassign vehicles, expedite maintenance, approve rentals if needed"
+Asset Utilization,Assigned power/water assets / available assets,70% - 90%,50% - 69% or 91% - 95%,<50% or >95%,Daily,Asset Coordinator,"Balance asset assignments, reposition underused assets"
+Maintenance Compliance,Completed PMs / scheduled PMs,>= 95%,90% - 94%,< 90%,Daily,Maintenance Supervisor,"Prioritize overdue PMs, review parts/labor constraints"
+Downtime Rate,Out-of-service hours / total available hours,<= 5%,6% - 10%,> 10%,Daily,Fleet Manager,Root-cause high downtime units and evaluate replacement
+Fuel/Energy Variance,Actual consumption vs benchmark,<= 5%,6% - 10%,> 10%,Weekly,Energy Manager,"Review idle time, driver behavior, route efficiency"
+Route Efficiency,Planned miles / actual miles,>= 92%,85% - 91%,< 85%,Daily,Dispatch Lead,Optimize routing and reduce empty miles
+Critical Alert Closure,Closed critical alerts / total critical alerts,>= 95%,85% - 94%,< 85%,Daily,Operations Director,Escalate overdue critical alerts
+Estimated Savings Pipeline,Sum of approved recommendation savings,>= monthly goal,75% - 99% of goal,<75% of goal,Weekly,Business Analyst,Advance high-value recommendations to implementation

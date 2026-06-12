@@ -1,0 +1,9 @@
+rec_id,category,finding,recommended_action,priority,estimated_annual_savings,implementation_cost,net_year_1_impact,owner,status,target_date,confidence,data_source
+REC-001,Routing,Actual miles exceed planned miles on long regional routes,Implement route optimization and daily dispatch review,High,85000,30000,55000,Operations,In Progress,2026-08-15 00:00:00,86,Route Efficiency + Fuel & Energy
+REC-002,Maintenance,Repeat issues and extended downtime concentrated in older vehicles,Launch predictive maintenance triggers for high-risk units,Critical,125000,45000,80000,Fleet Maintenance,Approved,2026-07-30 00:00:00,90,Vehicles + Maintenance Logs
+REC-003,Asset Utilization,Power and water assets show avoidable emergency moves,Create regional staging hubs for critical assets,High,95000,55000,40000,Asset Management,Not Started,2026-09-01 00:00:00,82,Asset Movement Plan
+REC-004,Fuel,Idle hours and low MPG/kWh exceptions appear in multiple regions,Driver coaching and idle-reduction policy,Medium,65000,12000,53000,Safety & Training,Approved,2026-08-01 00:00:00,78,Fuel & Energy
+REC-005,Telematics,Some vehicles have declining telematics health scores,Standardize telematics QA checks during PM,Medium,40000,18000,22000,IT/Fleet,Not Started,2026-10-01 00:00:00,74,Vehicles
+REC-006,Water Operations,Water quality monitor/fail status requires faster response,Add pre-dispatch sanitization checklist and QR logs,High,55000,15000,40000,Water Ops,In Progress,2026-07-20 00:00:00,88,Water Sources
+REC-007,Power Operations,Low fuel/battery assets create move delays,Minimum reserve threshold and auto-restock trigger,High,70000,20000,50000,Power Ops,Approved,2026-07-15 00:00:00,84,Power Sources
+REC-008,Procurement,Maintenance parts delays increase downtime,Stock top 20 failure parts at regional hubs,Critical,110000,60000,50000,Procurement,Not Started,2026-09-15 00:00:00,80,Maintenance Logs

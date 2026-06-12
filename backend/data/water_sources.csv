@@ -1,0 +1,21 @@
+water_asset_id,asset_type,capacity_gal,region,current_location,assigned_vehicle,status,water_quality,fill_level,last_sanitized,next_sanitization,pump_health,risk_level,notes
+WTR-001,Filtration Unit,2500,Southwest,"Houston, TX",VH-012,Reserved,Monitor,25,2026-05-28 00:00:00,2026-06-28 00:00:00,81,High,Ready for deployment
+WTR-002,Filtration Unit,500,Southeast,"Charlotte, NC",VH-010,Reserved,Pass,25,2026-05-16 00:00:00,2026-06-27 00:00:00,70,High,NSF hose kit
+WTR-003,Water Trailer,5000,Southeast,"Nashville, TN",VH-011,In Transit,Pass,74,2026-05-23 00:00:00,2026-07-08 00:00:00,87,Low,NSF hose kit
+WTR-004,Filtration Unit,7500,Southeast,"Nashville, TN",,Available,Pass,44,2026-05-25 00:00:00,2026-07-03 00:00:00,65,Medium,Requires pump check
+WTR-005,Water Tanker,500,Southeast,"Jacksonville, FL",VH-028,Reserved,Pass,95,2026-05-28 00:00:00,2026-07-13 00:00:00,85,Low,Ready for deployment
+WTR-006,Portable Water Tank,5000,West,"Seattle, WA",VH-020,Assigned,Pass,31,2026-04-25 00:00:00,2026-06-16 00:00:00,85,High,Winterized
+WTR-007,Water Trailer,5000,Southeast,"Jacksonville, FL",VH-008,In Transit,Pass,76,2026-03-09 00:00:00,2026-04-15 00:00:00,91,High,NSF hose kit
+WTR-008,Filtration Unit,2500,Midwest,"Indianapolis, IN",VH-002,Assigned,Pass,88,2026-05-05 00:00:00,2026-06-27 00:00:00,85,Low,Ready for deployment
+WTR-009,Bladder Tank,500,Midwest,"Columbus, OH",,Needs Repair,Pass,36,2026-05-07 00:00:00,2026-06-12 00:00:00,61,High,Requires pump check
+WTR-010,Filtration Unit,5000,Southeast,"Charlotte, NC",VH-025,In Transit,Monitor,27,2026-03-20 00:00:00,2026-04-22 00:00:00,97,High,Ready for deployment
+WTR-011,Portable Water Tank,10000,Southeast,"Charlotte, NC",VH-024,In Transit,Pass,60,2026-05-24 00:00:00,2026-07-15 00:00:00,86,Low,NSF hose kit
+WTR-012,Portable Water Tank,500,Southeast,"Jacksonville, FL",VH-012,Assigned,Pass,80,2026-04-10 00:00:00,2026-05-29 00:00:00,69,High,Ready for deployment
+WTR-013,Portable Water Tank,500,West,"Denver, CO",,Reserved,Monitor,92,2026-05-22 00:00:00,2026-07-07 00:00:00,79,Medium,Requires pump check
+WTR-014,Water Tanker,1000,Midwest,"Detroit, MI",,Needs Repair,Pass,35,2026-05-18 00:00:00,2026-07-07 00:00:00,85,High,
+WTR-015,Water Tanker,500,Northeast,"Philadelphia, PA",VH-030,In Transit,Monitor,92,2026-05-15 00:00:00,2026-06-21 00:00:00,90,Medium,Winterized
+WTR-016,Water Tanker,500,West,"Salt Lake City, UT",,Needs Repair,Fail,58,2026-05-07 00:00:00,2026-06-21 00:00:00,64,High,Ready for deployment
+WTR-017,Portable Water Tank,500,Southeast,"Jacksonville, FL",VH-020,In Transit,Fail,92,2026-04-30 00:00:00,2026-06-20 00:00:00,65,High,Winterized
+WTR-018,Portable Water Tank,10000,Northeast,"Richmond, VA",,Available,Pass,78,2026-05-07 00:00:00,2026-06-28 00:00:00,55,High,Winterized
+WTR-019,Portable Water Tank,500,Midwest,"Columbus, OH",VH-001,Reserved,Monitor,71,2026-04-18 00:00:00,2026-06-04 00:00:00,93,High,
+WTR-020,Portable Water Tank,2500,Northeast,"Newark, NJ",VH-015,Assigned,Monitor,49,2026-05-06 00:00:00,2026-06-15 00:00:00,64,High,NSF hose kit

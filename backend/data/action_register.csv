@@ -1,0 +1,6 @@
+action_id,source_kpi,alert_level,issue,owner,due_date,priority,status,expected_impact,savings_estimate,closeout_notes
+A-001,Fleet Availability,Red,Three vehicles unavailable due to overdue parts,Maintenance Supervisor,2026-06-12 00:00:00,High,Open,Restore 2 vehicles to service,8500,
+A-002,Fuel/Energy Variance,Yellow,Route 14 diesel usage 12% above benchmark,Dispatch Lead,2026-06-14 00:00:00,Medium,Open,Reduce fuel waste,4200,
+A-003,Asset Utilization,Red,Generator P-014 idle while Site C has shortage,Asset Coordinator,2026-06-11 00:00:00,High,In Progress,Prevent power capacity gap,6000,
+A-004,Water Allocation,Yellow,Tank W-006 inspection due before next dispatch,Safety Lead,2026-06-13 00:00:00,Medium,Open,Reduce safety/compliance risk,2500,
+A-005,Route Efficiency,Green,Pilot route optimization on Midwest corridor,Business Analyst,2026-06-20 00:00:00,Low,Planned,Reduce empty miles,12000,

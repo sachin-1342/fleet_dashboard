@@ -1,0 +1,41 @@
+move_id,asset_id,asset_class,from_location,to_location,assigned_vehicle,requested_by,priority,move_date,distance_miles,estimated_move_cost,status,dependency,recommendation
+MOV-001,WTR-020,Water,"Newark, NJ","Houston, TX",VH-029,Field Services,High,2026-07-02 00:00:00,442,1837,Planned,Staging bay reserved,Standard dispatch
+MOV-002,WTR-006,Water,"Seattle, WA","Baltimore, MD",VH-001,Facilities,High,2026-06-27 00:00:00,68,621,Planned,Operator assigned,Standard dispatch
+MOV-003,WTR-009,Water,"Columbus, OH","Atlanta, GA",VH-003,Facilities,High,2026-06-22 00:00:00,210,1083,Approved,Staging bay reserved,Standard dispatch
+MOV-004,PWR-003,Power,"Detroit, MI","Jacksonville, FL",VH-027,Operations,Medium,2026-06-22 00:00:00,468,1671,Approved,Fuel stop confirmed,Standard dispatch
+MOV-005,PWR-006,Power,"Atlanta, GA","Atlanta, GA",VH-012,Emergency Response,Low,2026-06-08 00:00:00,589,2064,Approved,No dependency,Bundle with regional move
+MOV-006,PWR-020,Power,"Salt Lake City, UT","Dallas, TX",VH-002,Field Services,Low,2026-06-13 00:00:00,396,1437,On Hold,No dependency,Standard dispatch
+MOV-007,WTR-001,Water,"Houston, TX","Jacksonville, FL",VH-001,Facilities,Low,2026-06-16 00:00:00,655,2279,Completed,Fuel stop confirmed,Bundle with regional move
+MOV-008,PWR-003,Power,"Detroit, MI","Dallas, TX",VH-026,Emergency Response,Critical,2026-06-17 00:00:00,214,1446,Planned,Staging bay reserved,Expedite + verify readiness
+MOV-009,WTR-004,Water,"Nashville, TN","Nashville, TN",VH-020,Emergency Response,Critical,2026-06-17 00:00:00,748,3181,In Transit,Awaiting inspection,Expedite + verify readiness
+MOV-010,PWR-001,Power,"Baltimore, MD","Los Angeles, CA",VH-001,Emergency Response,High,2026-06-07 00:00:00,501,2028,Completed,No dependency,Bundle with regional move
+MOV-011,WTR-008,Water,"Indianapolis, IN","Houston, TX",VH-030,Field Services,Low,2026-06-12 00:00:00,23,225,In Transit,Operator assigned,Standard dispatch
+MOV-012,WTR-001,Water,"Houston, TX","Jacksonville, FL",VH-012,Field Services,Critical,2026-07-03 00:00:00,217,1455,Completed,Operator assigned,Standard dispatch
+MOV-013,WTR-007,Water,"Jacksonville, FL","Philadelphia, PA",VH-016,Emergency Response,Medium,2026-06-11 00:00:00,451,1616,Planned,Fuel stop confirmed,Standard dispatch
+MOV-014,WTR-020,Water,"Newark, NJ","Baltimore, MD",VH-004,Field Services,Low,2026-07-02 00:00:00,741,2558,Completed,Operator assigned,Bundle with regional move
+MOV-015,PWR-009,Power,"Los Angeles, CA","Oklahoma City, OK",VH-020,Emergency Response,High,2026-07-05 00:00:00,695,2659,Planned,Awaiting inspection,Bundle with regional move
+MOV-016,PWR-018,Power,"Atlanta, GA","Salt Lake City, UT",VH-012,Field Services,Medium,2026-06-17 00:00:00,218,859,Completed,Operator assigned,Standard dispatch
+MOV-017,PWR-016,Power,"Phoenix, AZ","Detroit, MI",VH-010,Field Services,High,2026-06-21 00:00:00,81,663,Completed,Awaiting inspection,Standard dispatch
+MOV-018,WTR-013,Water,"Denver, CO","Denver, CO",VH-021,Operations,Critical,2026-07-12 00:00:00,490,2343,Planned,Fuel stop confirmed,Expedite + verify readiness
+MOV-019,WTR-011,Water,"Charlotte, NC","Indianapolis, IN",VH-030,Operations,Medium,2026-06-03 00:00:00,315,1174,Approved,Fuel stop confirmed,Standard dispatch
+MOV-020,PWR-013,Power,"Detroit, MI","Denver, CO",VH-030,Emergency Response,Critical,2026-06-24 00:00:00,539,2502,Approved,No dependency,Expedite + verify readiness
+MOV-021,PWR-001,Power,"Baltimore, MD","Newark, NJ",VH-007,Field Services,Critical,2026-06-24 00:00:00,363,1930,Approved,Fuel stop confirmed,Expedite + verify readiness
+MOV-022,PWR-017,Power,"Denver, CO","Baltimore, MD",VH-027,Emergency Response,Critical,2026-06-21 00:00:00,433,2157,In Transit,Operator assigned,Expedite + verify readiness
+MOV-023,PWR-005,Power,"Chicago, IL","Chicago, IL",VH-026,Operations,Low,2026-07-06 00:00:00,510,1808,Planned,No dependency,Bundle with regional move
+MOV-024,WTR-006,Water,"Seattle, WA","Denver, CO",VH-021,Facilities,Critical,2026-07-12 00:00:00,182,1342,Completed,Awaiting inspection,Standard dispatch
+MOV-025,PWR-019,Power,"Baltimore, MD","Jacksonville, FL",VH-002,Operations,Medium,2026-07-07 00:00:00,380,1385,Completed,No dependency,Standard dispatch
+MOV-026,WTR-004,Water,"Nashville, TN","Indianapolis, IN",VH-024,Facilities,Low,2026-06-14 00:00:00,21,218,Completed,Operator assigned,Standard dispatch
+MOV-027,PWR-008,Power,"Detroit, MI","Richmond, VA",VH-019,Operations,Medium,2026-06-30 00:00:00,181,738,Approved,Fuel stop confirmed,Standard dispatch
+MOV-028,WTR-016,Water,"Salt Lake City, UT","Indianapolis, IN",VH-003,Emergency Response,Medium,2026-07-03 00:00:00,190,768,Approved,Awaiting inspection,Standard dispatch
+MOV-029,PWR-011,Power,"Charlotte, NC","Denver, CO",VH-030,Emergency Response,Critical,2026-06-07 00:00:00,407,2073,Completed,Operator assigned,Standard dispatch
+MOV-030,PWR-009,Power,"Los Angeles, CA","Richmond, VA",VH-011,Field Services,Critical,2026-07-09 00:00:00,666,2915,Completed,Fuel stop confirmed,Bundle with regional move
+MOV-031,PWR-015,Power,"Jacksonville, FL","Seattle, WA",VH-020,Operations,High,2026-07-01 00:00:00,202,1057,On Hold,Operator assigned,Standard dispatch
+MOV-032,WTR-006,Water,"Seattle, WA","Denver, CO",VH-013,Operations,Medium,2026-06-08 00:00:00,168,696,Approved,Operator assigned,Standard dispatch
+MOV-033,WTR-016,Water,"Salt Lake City, UT","Newark, NJ",VH-004,Facilities,Low,2026-07-09 00:00:00,481,1713,On Hold,Awaiting inspection,Standard dispatch
+MOV-034,PWR-020,Power,"Salt Lake City, UT","Denver, CO",VH-014,Facilities,Low,2026-07-13 00:00:00,391,1421,Completed,Staging bay reserved,Standard dispatch
+MOV-035,PWR-012,Power,"Los Angeles, CA","Philadelphia, PA",VH-020,Facilities,Low,2026-06-30 00:00:00,255,979,Completed,Staging bay reserved,Standard dispatch
+MOV-036,PWR-012,Power,"Los Angeles, CA","Oklahoma City, OK",VH-004,Operations,Critical,2026-06-09 00:00:00,382,1992,Completed,Awaiting inspection,Standard dispatch
+MOV-037,WTR-009,Water,"Columbus, OH","Los Angeles, CA",VH-002,Operations,High,2026-06-06 00:00:00,336,1492,On Hold,Fuel stop confirmed,Standard dispatch
+MOV-038,WTR-013,Water,"Denver, CO","Houston, TX",VH-001,Field Services,Critical,2026-07-10 00:00:00,724,3103,Planned,Operator assigned,Expedite + verify readiness
+MOV-039,WTR-012,Water,"Jacksonville, FL","Charlotte, NC",VH-022,Field Services,High,2026-06-05 00:00:00,374,1616,On Hold,Awaiting inspection,Standard dispatch
+MOV-040,WTR-001,Water,"Houston, TX","Salt Lake City, UT",VH-029,Field Services,Low,2026-06-10 00:00:00,275,1044,On Hold,No dependency,Standard dispatch

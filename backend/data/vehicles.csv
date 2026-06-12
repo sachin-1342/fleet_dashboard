@@ -1,0 +1,31 @@
+vehicle_id,vin,vehicle_type,region,home_base,current_location,assigned_driver,fuel_type,year,mileage,status,telematics_health,utilization,idle_hours_mo,downtime_days,last_service,next_service_due,maintenance_risk,efficiency_score,notes
+VH-001,1FTFW1E00001HLRN,Service Van,Southeast,"Jacksonville, FL","Jacksonville, FL",A. Johnson,Electric,2017,36988,Maintenance,75,68,43,13,2026-04-03 00:00:00,2026-06-16 00:00:00,High,0,GPS installed
+VH-002,1FTFW1E00002HLRN,Class 8 Tractor,Midwest,"Detroit, MI","Chicago, IL",L. Nguyen,Diesel,2025,129285,Active,90,52,64.8,0,2025-12-31 00:00:00,2026-04-30 00:00:00,High,0,GPS installed
+VH-003,1FTFW1E00003HLRN,Pickup Truck,Midwest,"Chicago, IL","Chicago, IL",S. Thompson,Electric,2019,159737,Active,81,80,57,1,2026-05-01 00:00:00,2026-08-03 00:00:00,Medium,5,Needs inspection
+VH-004,1FTFW1E00004HLRN,Water Tanker,Northeast,"Baltimore, MD","Baltimore, MD",A. Johnson,Diesel,2020,148132,In Service,85,94,26.8,6,2026-02-24 00:00:00,2026-06-12 00:00:00,High,34,Asset-ready
+VH-005,1FTFW1E00005HLRN,Pickup Truck,West,"Salt Lake City, UT","Denver, CO",D. Wilson,CNG,2024,108040,In Service,81,83,66.8,0,2026-01-16 00:00:00,2026-05-19 00:00:00,High,0,Asset-ready
+VH-006,1FTFW1E00006HLRN,Class 8 Tractor,Southwest,"Oklahoma City, OK","Dallas, TX",A. Johnson,Diesel,2018,164296,In Service,100,65,28.4,3,2025-12-26 00:00:00,2026-05-08 00:00:00,High,26,Seasonal surge support
+VH-007,1FTFW1E00007HLRN,Box Truck,Southeast,"Nashville, TN","Atlanta, GA",D. Wilson,Diesel,2017,209669,In Service,92,81,67.6,6,2026-03-16 00:00:00,2026-07-13 00:00:00,High,0,
+VH-008,1FTFW1E00008HLRN,Service Van,Southeast,"Atlanta, GA","Charlotte, NC",D. Wilson,CNG,2018,147418,Active,96,63,15.8,1,2026-02-15 00:00:00,2026-06-15 00:00:00,High,41,High-priority route
+VH-009,1FTFW1E00009HLRN,Water Tanker,Southwest,"Houston, TX","Dallas, TX",M. Lee,Diesel,2021,53894,Maintenance,99,80,24.7,11,2026-02-25 00:00:00,2026-06-23 00:00:00,High,22,Asset-ready
+VH-010,1FTFW1E00010HLRN,Service Van,Midwest,"Columbus, OH","Detroit, MI",N. Brooks,Gasoline,2017,145130,Maintenance,77,61,24.9,7,2026-02-09 00:00:00,2026-06-27 00:00:00,High,14,Needs inspection
+VH-011,1FTFW1E00011HLRN,Water Tanker,West,"Los Angeles, CA","Seattle, WA",B. Carter,Diesel,2017,137706,Maintenance,96,88,55.9,11,2026-02-15 00:00:00,2026-06-16 00:00:00,High,0,High-priority route
+VH-012,1FTFW1E00012HLRN,Class 8 Tractor,Southwest,"Houston, TX","Dallas, TX",K. Patel,Diesel,2020,35654,Standby,86,55,14.6,0,2026-05-01 00:00:00,2026-07-10 00:00:00,Medium,37,Seasonal surge support
+VH-013,1FTFW1E00013HLRN,Class 8 Tractor,West,"Los Angeles, CA","Los Angeles, CA",D. Wilson,Diesel,2018,72513,In Service,76,85,23.1,3,2025-12-24 00:00:00,2026-04-19 00:00:00,High,37,High-priority route
+VH-014,1FTFW1E00014HLRN,Box Truck,Southwest,"Houston, TX","Phoenix, AZ",M. Lee,Electric,2021,40514,Active,95,66,52.4,6,2026-04-16 00:00:00,2026-08-30 00:00:00,Medium,0,GPS installed
+VH-015,1FTFW1E00015HLRN,Class 8 Tractor,West,"Salt Lake City, UT","Denver, CO",L. Nguyen,Diesel,2025,96142,Standby,99,50,49.8,2,2026-01-15 00:00:00,2026-05-11 00:00:00,High,0,Asset-ready
+VH-016,1FTFW1E00016HLRN,Water Tanker,West,"Denver, CO","Denver, CO",L. Nguyen,Diesel,2022,184839,Active,97,95,67.1,1,2026-03-27 00:00:00,2026-07-26 00:00:00,High,7,
+VH-017,1FTFW1E00017HLRN,Pickup Truck,Southwest,"Dallas, TX","Houston, TX",A. Johnson,Diesel,2017,91247,Active,78,89,44.3,3,2026-02-02 00:00:00,2026-05-27 00:00:00,High,18,Needs inspection
+VH-018,1FTFW1E00018HLRN,Box Truck,Midwest,"Chicago, IL","Indianapolis, IN",N. Brooks,Gasoline,2022,71575,Active,100,84,58.4,6,2026-02-28 00:00:00,2026-05-19 00:00:00,High,1,
+VH-019,1FTFW1E00019HLRN,Box Truck,Midwest,"Detroit, MI","Chicago, IL",M. Lee,Gasoline,2023,184682,Active,97,91,31.8,4,2026-05-06 00:00:00,2026-08-04 00:00:00,High,35,Asset-ready
+VH-020,1FTFW1E00020HLRN,Box Truck,West,"Los Angeles, CA","Denver, CO",R. Garcia,Gasoline,2026,174203,Standby,93,67,17.4,9,2026-04-24 00:00:00,2026-07-05 00:00:00,High,25,GPS installed
+VH-021,1FTFW1E00021HLRN,Service Van,Midwest,"Chicago, IL","Columbus, OH",D. Wilson,Diesel,2021,73778,Active,79,93,43.2,2,2026-01-08 00:00:00,2026-05-11 00:00:00,High,24,Asset-ready
+VH-022,1FTFW1E00022HLRN,Water Tanker,West,"Denver, CO","Denver, CO",D. Wilson,Diesel,2023,149504,Active,76,78,38.6,6,2026-04-11 00:00:00,2026-06-20 00:00:00,High,11,Asset-ready
+VH-023,1FTFW1E00023HLRN,Class 8 Tractor,West,"Denver, CO","Salt Lake City, UT",J. Smith,Diesel,2025,34188,Active,88,78,41.3,0,2026-01-04 00:00:00,2026-03-22 00:00:00,High,24,Asset-ready
+VH-024,1FTFW1E00024HLRN,Water Tanker,Northeast,"Newark, NJ","Richmond, VA",L. Nguyen,Diesel,2024,165253,Active,100,49,34.6,9,2025-12-23 00:00:00,2026-05-07 00:00:00,High,0,Asset-ready
+VH-025,1FTFW1E00025HLRN,Box Truck,West,"Los Angeles, CA","Seattle, WA",D. Wilson,CNG,2020,201295,Active,100,61,63.4,1,2026-02-02 00:00:00,2026-04-30 00:00:00,High,0,High-priority route
+VH-026,1FTFW1E00026HLRN,Class 8 Tractor,Southeast,"Charlotte, NC","Jacksonville, FL",C. Davis,Diesel,2020,130286,Active,93,64,55,1,2026-02-23 00:00:00,2026-05-22 00:00:00,High,1,Needs inspection
+VH-027,1FTFW1E00027HLRN,Box Truck,Northeast,"Baltimore, MD","Newark, NJ",K. Patel,Electric,2019,193068,Maintenance,77,90,33.9,13,2026-02-13 00:00:00,2026-06-06 00:00:00,High,9,High-priority route
+VH-028,1FTFW1E00028HLRN,Pickup Truck,Northeast,"Philadelphia, PA","Baltimore, MD",A. Johnson,Diesel,2022,163240,Active,94,46,31.1,9,2026-03-13 00:00:00,2026-07-26 00:00:00,High,0,GPS installed
+VH-029,1FTFW1E00029HLRN,Pickup Truck,Northeast,"Richmond, VA","Newark, NJ",A. Johnson,Hybrid,2017,65592,Active,76,72,59,2,2026-02-13 00:00:00,2026-05-13 00:00:00,High,0,Seasonal surge support
+VH-030,1FTFW1E00030HLRN,Class 8 Tractor,Southeast,"Charlotte, NC","Atlanta, GA",T. Brown,Diesel,2019,129494,Maintenance,80,46,46.1,17,2026-03-22 00:00:00,2026-06-10 00:00:00,High,0,Seasonal surge support

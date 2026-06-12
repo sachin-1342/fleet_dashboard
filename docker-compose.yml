@@ -1,0 +1,14 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: rhea-db
+    environment:
+      POSTGRES_USER: rhea
+      POSTGRES_PASSWORD: rhea
+      POSTGRES_DB: rhea
+    ports:
+      - "5432:5432"
+    volumes:
+      - rhea_pgdata:/var/lib/postgresql/data
+volumes:
+  rhea_pgdata:

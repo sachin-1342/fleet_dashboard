@@ -1,0 +1,21 @@
+power_asset_id,power_type,capacity_kw,runtime_hours,region,current_location,assigned_vehicle,status,fuel_battery_level,last_inspection,next_inspection,mobility_readiness,risk_level,notes
+PWR-001,Hybrid Generator,75,433,Northeast,"Baltimore, MD",,Reserved,88,2026-04-18 00:00:00,2026-06-22 00:00:00,72,High,Load bank tested
+PWR-002,Battery Bank,100,2455,Midwest,"Indianapolis, IN",VH-001,In Transit,74,2026-05-08 00:00:00,2026-06-19 00:00:00,95,High,
+PWR-003,Diesel Generator,25,4222,Midwest,"Detroit, MI",VH-011,In Transit,67,2026-02-18 00:00:00,2026-03-21 00:00:00,57,High,
+PWR-004,Mobile Substation,250,4230,Southwest,"Phoenix, AZ",VH-029,Assigned,90,2026-04-04 00:00:00,2026-05-10 00:00:00,97,High,Cable kit complete
+PWR-005,Battery Bank,25,1143,Midwest,"Chicago, IL",VH-006,In Transit,52,2026-02-14 00:00:00,2026-05-11 00:00:00,80,High,Load bank tested
+PWR-006,Battery Bank,100,2480,Southeast,"Atlanta, GA",VH-005,Reserved,83,2026-05-24 00:00:00,2026-06-28 00:00:00,87,Low,Requires fuel stop
+PWR-007,Battery Bank,200,2082,Midwest,"Chicago, IL",VH-008,Assigned,68,2026-04-04 00:00:00,2026-05-04 00:00:00,78,High,Towable
+PWR-008,Mobile Substation,150,4198,Midwest,"Detroit, MI",VH-005,In Transit,83,2026-05-31 00:00:00,2026-07-21 00:00:00,60,High,Cable kit complete
+PWR-009,Mobile Substation,25,3307,West,"Los Angeles, CA",,Available,46,2026-05-20 00:00:00,2026-07-05 00:00:00,64,High,Towable
+PWR-010,Hybrid Generator,250,2751,Southeast,"Jacksonville, FL",VH-002,Assigned,54,2026-03-18 00:00:00,2026-05-20 00:00:00,97,High,Cable kit complete
+PWR-011,Hybrid Generator,250,4221,Southeast,"Charlotte, NC",,Needs Repair,40,2026-03-10 00:00:00,2026-04-18 00:00:00,100,High,
+PWR-012,Hybrid Generator,100,777,West,"Los Angeles, CA",,Needs Repair,37,2026-02-14 00:00:00,2026-05-07 00:00:00,98,High,Load bank tested
+PWR-013,Diesel Generator,25,5210,Midwest,"Detroit, MI",VH-030,In Transit,92,2026-05-18 00:00:00,2026-07-11 00:00:00,90,Low,Requires fuel stop
+PWR-014,Hybrid Generator,50,4388,Southeast,"Atlanta, GA",,Available,43,2026-04-03 00:00:00,2026-06-23 00:00:00,87,High,Requires fuel stop
+PWR-015,Solar Trailer,500,4126,Southeast,"Jacksonville, FL",,Available,65,2026-02-12 00:00:00,2026-03-30 00:00:00,68,High,Load bank tested
+PWR-016,Hybrid Generator,75,2797,Southwest,"Phoenix, AZ",VH-024,In Transit,60,2026-05-26 00:00:00,2026-08-03 00:00:00,59,High,Towable
+PWR-017,Mobile Substation,150,895,West,"Denver, CO",,Needs Repair,96,2026-05-14 00:00:00,2026-06-13 00:00:00,58,High,Requires fuel stop
+PWR-018,Diesel Generator,100,2633,Southeast,"Atlanta, GA",,Needs Repair,94,2026-04-25 00:00:00,2026-06-23 00:00:00,84,High,Requires fuel stop
+PWR-019,Battery Bank,250,1798,Northeast,"Baltimore, MD",VH-014,In Transit,99,2026-05-22 00:00:00,2026-08-12 00:00:00,83,Low,Load bank tested
+PWR-020,Solar Trailer,150,1003,West,"Salt Lake City, UT",,Available,68,2026-05-13 00:00:00,2026-07-29 00:00:00,78,Low,Cable kit complete

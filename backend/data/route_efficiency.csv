@@ -1,0 +1,81 @@
+route_id,date,region,vehicle_id,route_type,planned_miles,actual_miles,variance_miles,planned_stops,completed_stops,on_time,asset_delivered,route_efficiency_score,issue_notes
+RTE-001,2026-04-10 00:00:00,West,VH-023,Inspection,368,345,-23,9,9,73,Yes,77,Customer hold
+RTE-002,2026-05-09 00:00:00,West,VH-013,Emergency Response,525,513,-12,10,10,66,No,73,Traffic delay
+RTE-003,2026-05-21 00:00:00,West,VH-022,Emergency Response,523,541,18,14,14,71,Yes,74,Customer hold
+RTE-004,2026-05-05 00:00:00,Southeast,VH-030,Delivery,274,239,-35,14,14,75,Yes,78,Weather
+RTE-005,2026-04-26 00:00:00,West,VH-013,Inspection,90,186,96,11,11,79,Yes,70,Efficient
+RTE-006,2026-04-06 00:00:00,West,VH-022,Asset Relocation,407,362,-45,5,5,67,Yes,74,Weather
+RTE-007,2026-04-15 00:00:00,West,VH-022,Service,163,127,-36,12,12,87,No,84,
+RTE-008,2026-05-10 00:00:00,Northeast,VH-024,Inspection,453,464,11,10,8,70,No,66,Customer hold
+RTE-009,2026-05-05 00:00:00,West,VH-023,Asset Relocation,565,635,70,18,18,78,Yes,72,Efficient
+RTE-010,2026-05-22 00:00:00,West,VH-025,Delivery,243,209,-34,10,10,99,Yes,90,Weather
+RTE-011,2026-05-20 00:00:00,Midwest,VH-002,Emergency Response,222,268,46,13,12,70,Yes,67,Weather
+RTE-012,2026-04-30 00:00:00,West,VH-022,Inspection,548,626,78,9,9,65,Yes,65,
+RTE-013,2026-05-11 00:00:00,Southwest,VH-012,Service,356,345,-11,6,4,80,No,67,Weather
+RTE-014,2026-05-25 00:00:00,West,VH-022,Emergency Response,208,316,108,16,15,78,Yes,66,Customer hold
+RTE-015,2026-05-20 00:00:00,West,VH-016,Service,261,227,-34,3,3,84,Yes,82,Efficient
+RTE-016,2026-05-14 00:00:00,Northeast,VH-004,Delivery,215,253,38,16,15,88,Yes,78,Traffic delay
+RTE-017,2026-05-26 00:00:00,Southeast,VH-001,Inspection,529,608,79,4,4,81,No,73,Efficient
+RTE-018,2026-04-21 00:00:00,Southeast,VH-007,Emergency Response,606,643,37,2,2,70,Yes,71,
+RTE-019,2026-04-09 00:00:00,Southeast,VH-008,Delivery,130,120,-10,2,2,90,Yes,85,Customer hold
+RTE-020,2026-05-08 00:00:00,Southwest,VH-006,Delivery,588,586,-2,5,5,85,Yes,83,Customer hold
+RTE-021,2026-05-29 00:00:00,Southeast,VH-008,Service,427,416,-11,13,13,80,Yes,80,Detour
+RTE-022,2026-05-01 00:00:00,Southeast,VH-026,Delivery,462,429,-33,8,7,92,Yes,81,Detour
+RTE-023,2026-05-04 00:00:00,Midwest,VH-019,Inspection,132,123,-9,9,9,73,Yes,77,Traffic delay
+RTE-024,2026-06-01 00:00:00,Northeast,VH-028,Service,500,577,77,8,8,88,No,76,Weather
+RTE-025,2026-05-28 00:00:00,Midwest,VH-010,Inspection,123,92,-31,18,17,86,Yes,81,
+RTE-026,2026-05-04 00:00:00,Northeast,VH-027,Asset Relocation,230,227,-3,14,14,65,Yes,73,Detour
+RTE-027,2026-05-05 00:00:00,Southeast,VH-007,Asset Relocation,530,506,-24,12,10,94,Yes,80,Efficient
+RTE-028,2026-04-26 00:00:00,West,VH-020,Asset Relocation,133,103,-30,12,10,84,No,75,Customer hold
+RTE-029,2026-04-08 00:00:00,West,VH-016,Delivery,190,221,31,12,10,66,Yes,63,
+RTE-030,2026-04-27 00:00:00,Northeast,VH-024,Asset Relocation,508,484,-24,6,4,88,No,71,Customer hold
+RTE-031,2026-05-25 00:00:00,Southwest,VH-017,Delivery,296,395,99,16,15,81,Yes,68,Weather
+RTE-032,2026-04-29 00:00:00,Midwest,VH-018,Emergency Response,164,175,11,10,10,77,No,77,Weather
+RTE-033,2026-04-08 00:00:00,Midwest,VH-018,Inspection,519,531,12,5,3,70,Yes,58,Efficient
+RTE-034,2026-05-26 00:00:00,West,VH-005,Inspection,565,660,95,18,18,97,No,79,Detour
+RTE-035,2026-05-09 00:00:00,Southwest,VH-006,Asset Relocation,246,345,99,17,17,73,Yes,67,Efficient
+RTE-036,2026-05-03 00:00:00,Southeast,VH-008,Emergency Response,98,148,50,3,3,78,Yes,74,
+RTE-037,2026-04-04 00:00:00,West,VH-005,Emergency Response,486,463,-23,8,6,72,Yes,66,Customer hold
+RTE-038,2026-05-09 00:00:00,Northeast,VH-024,Asset Relocation,399,356,-43,10,10,80,Yes,80,
+RTE-039,2026-04-27 00:00:00,West,VH-016,Emergency Response,94,203,109,13,13,87,Yes,73,Traffic delay
+RTE-040,2026-05-31 00:00:00,Southeast,VH-030,Asset Relocation,298,318,20,13,13,93,No,85,Traffic delay
+RTE-041,2026-05-21 00:00:00,Southeast,VH-026,Delivery,71,150,79,5,5,81,Yes,73,
+RTE-042,2026-04-02 00:00:00,West,VH-022,Inspection,439,430,-9,10,8,82,Yes,73,Traffic delay
+RTE-043,2026-04-11 00:00:00,West,VH-011,Service,204,283,79,18,17,67,Yes,63,Weather
+RTE-044,2026-05-18 00:00:00,West,VH-020,Asset Relocation,451,527,76,7,6,90,Yes,72,Customer hold
+RTE-045,2026-05-19 00:00:00,West,VH-011,Delivery,590,600,10,11,11,67,Yes,73,
+RTE-046,2026-05-12 00:00:00,West,VH-015,Service,389,491,102,16,15,87,Yes,71,Detour
+RTE-047,2026-04-06 00:00:00,West,VH-016,Asset Relocation,391,404,13,2,2,94,Yes,86,
+RTE-048,2026-04-30 00:00:00,West,VH-005,Emergency Response,197,221,24,14,14,69,Yes,72,Detour
+RTE-049,2026-04-05 00:00:00,Midwest,VH-019,Service,590,694,104,6,6,100,Yes,80,Efficient
+RTE-050,2026-04-19 00:00:00,Midwest,VH-021,Service,151,198,47,11,11,74,Yes,72,Customer hold
+RTE-051,2026-04-17 00:00:00,Northeast,VH-024,Inspection,421,506,85,9,9,100,Yes,82,Traffic delay
+RTE-052,2026-04-05 00:00:00,West,VH-023,Delivery,395,432,37,17,15,88,Yes,76,Customer hold
+RTE-053,2026-05-04 00:00:00,West,VH-005,Inspection,188,195,7,2,1,90,Yes,64,Weather
+RTE-054,2026-04-16 00:00:00,Midwest,VH-019,Asset Relocation,117,108,-9,11,11,81,Yes,81,Traffic delay
+RTE-055,2026-05-13 00:00:00,Southeast,VH-030,Asset Relocation,244,348,104,4,2,76,Yes,48,Efficient
+RTE-056,2026-05-15 00:00:00,Southwest,VH-012,Emergency Response,488,460,-28,17,17,76,Yes,78,Weather
+RTE-057,2026-05-07 00:00:00,Midwest,VH-021,Inspection,324,339,15,2,2,68,Yes,73,Detour
+RTE-058,2026-05-24 00:00:00,Midwest,VH-010,Asset Relocation,563,543,-20,8,8,68,Yes,74,Traffic delay
+RTE-059,2026-04-28 00:00:00,Midwest,VH-003,Service,399,388,-11,2,2,82,Yes,81,Traffic delay
+RTE-060,2026-04-23 00:00:00,Southeast,VH-007,Emergency Response,379,417,38,2,1,90,Yes,61,Traffic delay
+RTE-061,2026-04-13 00:00:00,Northeast,VH-028,Inspection,474,440,-34,4,2,86,No,63,Customer hold
+RTE-062,2026-05-29 00:00:00,West,VH-015,Inspection,63,24,-39,12,10,85,Yes,76,Weather
+RTE-063,2026-04-13 00:00:00,Midwest,VH-003,Service,69,63,-6,8,8,98,Yes,89,Customer hold
+RTE-064,2026-05-18 00:00:00,Southwest,VH-014,Asset Relocation,402,494,92,6,4,86,Yes,60,
+RTE-065,2026-05-09 00:00:00,West,VH-016,Asset Relocation,82,116,34,16,14,82,Yes,73,Weather
+RTE-066,2026-05-23 00:00:00,Southwest,VH-009,Delivery,59,156,97,17,17,88,No,74,Traffic delay
+RTE-067,2026-04-30 00:00:00,Southeast,VH-030,Delivery,78,67,-11,5,5,99,Yes,90,Customer hold
+RTE-068,2026-05-31 00:00:00,West,VH-020,Emergency Response,424,417,-7,7,7,98,Yes,89,Efficient
+RTE-069,2026-05-19 00:00:00,Northeast,VH-028,Emergency Response,560,569,9,13,12,94,Yes,83,Traffic delay
+RTE-070,2026-05-18 00:00:00,West,VH-022,Asset Relocation,65,36,-29,14,14,68,No,74,Efficient
+RTE-071,2026-05-16 00:00:00,Southeast,VH-030,Inspection,434,446,12,2,2,66,Yes,72,Weather
+RTE-072,2026-04-06 00:00:00,Southwest,VH-012,Inspection,258,296,38,15,15,84,Yes,78,Detour
+RTE-073,2026-05-14 00:00:00,Southeast,VH-026,Service,210,287,77,10,10,84,Yes,74,Traffic delay
+RTE-074,2026-05-19 00:00:00,West,VH-016,Asset Relocation,305,301,-4,12,10,93,Yes,80,Weather
+RTE-075,2026-04-07 00:00:00,Northeast,VH-028,Delivery,419,385,-34,16,16,92,Yes,86,
+RTE-076,2026-05-23 00:00:00,Southeast,VH-001,Asset Relocation,164,157,-7,2,2,84,Yes,82,Traffic delay
+RTE-077,2026-05-11 00:00:00,West,VH-025,Inspection,222,295,73,14,14,91,Yes,78,Traffic delay
+RTE-078,2026-04-30 00:00:00,Midwest,VH-019,Asset Relocation,290,296,6,2,2,73,Yes,76,Detour
+RTE-079,2026-04-06 00:00:00,Southwest,VH-014,Service,157,117,-40,3,3,69,Yes,75,Efficient
+RTE-080,2026-04-19 00:00:00,West,VH-005,Asset Relocation,588,652,64,2,2,79,Yes,73,
